@@ -386,13 +386,59 @@
   }
   .confirm-box {
     margin-top: 12px;
-    padding: 12px 14px;
+    padding: 16px 18px;
     background: var(--pearl);
     border: 1px solid var(--oak);
+    border-left: 3px solid var(--champagne);
     font-size: 12.5px;
     color: var(--espresso);
     display: none;
   }
+  .confirm-box.is-visible { display: block; }
+  .confirm-box h4 {
+    margin: 0 0 6px;
+    font-size: 13px;
+    letter-spacing: 0.06em;
+  }
+  .confirm-box p { margin: 0 0 10px; color: var(--taupe); line-height: 1.6; }
+  .confirm-box .confirm-text {
+    margin: 0 0 10px;
+    padding: 10px 12px;
+    background: var(--silk);
+    border: 1px solid var(--marble);
+    font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+    font-size: 11.5px;
+    line-height: 1.6;
+    white-space: pre-wrap;
+    color: var(--espresso);
+  }
+  .confirm-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .confirm-actions .btn { padding: 8px 16px; font-size: 10px; }
+  .confirm-note { font-size: 11px; color: var(--taupe); }
+  textarea {
+    width: 100%;
+    padding: 10px 11px;
+    border: 1px solid var(--marble);
+    border-radius: 2px;
+    background: var(--pearl);
+    color: var(--espresso);
+    font-family: inherit;
+    font-size: 13px;
+    resize: vertical;
+  }
+  .field-error {
+    margin-top: 4px;
+    font-size: 11px;
+    color: #8C3B2E;
+  }
+  input.is-invalid, textarea.is-invalid { border-color: #B4685A; background: #FDF7F5; }
+  .direct-line {
+    margin: 14px 0 0;
+    font-size: 11.5px;
+    color: var(--taupe);
+  }
+  .direct-line a { color: var(--champagne); text-decoration: none; border-bottom: 1px solid var(--oak); }
+  .direct-line a:hover { border-color: var(--champagne); }
 
   footer {
     background: var(--silk);
@@ -533,47 +579,63 @@
     </div>
 
     <div class="est-card">
-      <div class="form-grid">
-        <div>
-          <label for="r-region">Region</label>
-          <select id="r-region">
-            <option value="Fayetteville">Fayetteville</option>
-            <option value="Bentonville">Bentonville</option>
-            <option value="Garland County / Lake Hamilton">Garland County / Lake Hamilton</option>
-          </select>
+      <form id="inquiry-form" novalidate>
+        <div class="form-grid">
+          <div>
+            <label for="r-region">Region</label>
+            <select id="r-region">
+              <option value="Fayetteville">Fayetteville</option>
+              <option value="Bentonville">Bentonville</option>
+              <option value="Garland County / Lake Hamilton">Garland County / Lake Hamilton</option>
+            </select>
+          </div>
+          <div>
+            <label for="r-tier">Stewardship Tier</label>
+            <select id="r-tier">
+              <option value="stewardship">Private Residence Stewardship (Per Visit)</option>
+              <option value="lake">Luxury Lake-Home / STR Turnover</option>
+              <option value="reset">Seasonal Restorative Estate Reset</option>
+              <option value="arch">Post-Construction Architectural Handover</option>
+              <option value="watch">Absentee Estate Watch (Monthly Retainer)</option>
+            </select>
+          </div>
+          <div>
+            <label for="r-size">Residence Scale</label>
+            <select id="r-size">
+              <option value="1">2,000 – 3,000 sq. ft.</option>
+              <option value="1.35">3,000 – 4,500 sq. ft.</option>
+              <option value="1.75">4,500 – 7,000+ sq. ft.</option>
+            </select>
+          </div>
+          <div>
+            <label for="r-name">Your Name</label>
+            <input id="r-name" type="text" placeholder="Optional" autocomplete="name">
+          </div>
+          <div>
+            <label for="r-email">Email</label>
+            <input id="r-email" type="email" placeholder="you@example.com" autocomplete="email" aria-describedby="r-email-error" required>
+            <div class="field-error" id="r-email-error" hidden>Please enter a valid email so we can reply.</div>
+          </div>
+          <div>
+            <label for="r-phone">Phone</label>
+            <input id="r-phone" type="tel" placeholder="Optional" autocomplete="tel">
+          </div>
+          <div style="grid-column: 1 / -1;">
+            <label for="r-notes">Anything we should know?</label>
+            <textarea id="r-notes" rows="2" placeholder="Optional: finishes, pets, access notes, preferred timing"></textarea>
+          </div>
         </div>
-        <div>
-          <label for="r-tier">Stewardship Tier</label>
-          <select id="r-tier">
-            <option value="stewardship">Private Residence Stewardship (Per Visit)</option>
-            <option value="lake">Luxury Lake-Home / STR Turnover</option>
-            <option value="reset">Seasonal Restorative Estate Reset</option>
-            <option value="arch">Post-Construction Architectural Handover</option>
-            <option value="watch">Absentee Estate Watch (Monthly Retainer)</option>
-          </select>
-        </div>
-        <div>
-          <label for="r-size">Residence Scale</label>
-          <select id="r-size">
-            <option value="1">2,000 – 3,000 sq. ft.</option>
-            <option value="1.35">3,000 – 4,500 sq. ft.</option>
-            <option value="1.75">4,500 – 7,000+ sq. ft.</option>
-          </select>
-        </div>
-        <div>
-          <label for="r-name">Your Name</label>
-          <input id="r-name" type="text" placeholder="Optional">
-        </div>
-      </div>
 
-      <div class="quote-bar">
-        <div>
-          <div class="quote-val" id="q-val">$350 – $475</div>
-          <div class="quote-sub" id="q-sub">Example top-tier investment per visit · Confirmed at private walkthrough</div>
+        <div class="quote-bar">
+          <div>
+            <div class="quote-val" id="q-val">$350 – $475</div>
+            <div class="quote-sub" id="q-sub">Example top-tier investment per visit · Confirmed at private walkthrough</div>
+          </div>
+          <button class="btn btn-primary" id="q-btn" type="submit">Request Private Walkthrough</button>
         </div>
-        <button class="btn btn-primary" id="q-btn" type="button">Request Private Walkthrough</button>
-      </div>
-      <div class="confirm-box" id="q-confirm"></div>
+      </form>
+      <div class="confirm-box" id="q-confirm" role="status" aria-live="polite"></div>
+      <p class="direct-line">Prefer to write directly? <a href="mailto:Sterling.Property@pm.me">Sterling.Property@pm.me</a></p>
     </div>
   </section>
 
@@ -682,15 +744,141 @@
   document.getElementById("r-size").addEventListener("change", calc);
   calc();
 
-  document.getElementById("q-btn").addEventListener("click", function() {
+  /* Where inquiries go. Fill one of these to switch the button from a
+     prepared draft to a live send. Leave both empty to keep the draft mode. */
+  const INQUIRY_EMAIL = "Sterling.Property@pm.me";
+  const BOOKING_URL = "";
+
+  const form = document.getElementById("inquiry-form");
+  const box = document.getElementById("q-confirm");
+  const emailInput = document.getElementById("r-email");
+  const emailError = document.getElementById("r-email-error");
+
+  function isEmail(v) {
+    return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+  }
+
+  function buildSummary() {
     const reg = document.getElementById("r-region").value;
     const sel = document.getElementById("r-tier");
     const lbl = sel.options[sel.selectedIndex].text;
+    const scale = document.getElementById("r-size");
+    const size = scale.options[scale.selectedIndex].text;
     const val = document.getElementById("q-val").textContent;
     const nm = document.getElementById("r-name").value.trim();
-    const box = document.getElementById("q-confirm");
-    box.style.display = "block";
-    box.textContent = "Private inquiry preview" + (nm ? " — " + nm : "") + ": " + lbl + " in " + reg + " (" + val + "). Ready to connect to your private booking email or Jobber/ZenMaid link.";
+    const email = emailInput.value.trim();
+    const phone = document.getElementById("r-phone").value.trim();
+    const notes = document.getElementById("r-notes").value.trim();
+
+    const lines = [
+      "Private walkthrough request",
+      "",
+      "Name: " + (nm || "(not given)"),
+      "Email: " + email,
+      "Phone: " + (phone || "(not given)"),
+      "Region: " + reg,
+      "Service: " + lbl,
+      "Residence scale: " + size,
+      "Estimated investment: " + val,
+      "Notes: " + (notes || "(none)")
+    ];
+    return { text: lines.join("\n"), region: reg, service: lbl, estimate: val };
+  }
+
+  function showConfirmation(summary, mode) {
+    box.innerHTML = "";
+    const h = document.createElement("h4");
+    const p = document.createElement("p");
+    if (mode === "booking") {
+      h.textContent = "Finish your request in the new tab";
+      p.textContent = "The booking page opened in a new tab. Your details are below in case you need them.";
+    } else if (mode === "email") {
+      h.textContent = "Your email draft is opening";
+      p.textContent = "We reply to every private inquiry within one business day. If no email window appears, write to " + INQUIRY_EMAIL + " and paste the request below.";
+    } else {
+      h.textContent = "Your request is ready";
+      p.textContent = "Copy the request below and send it to Sterling. We reply to every private inquiry within one business day.";
+    }
+    const pre = document.createElement("div");
+    pre.className = "confirm-text";
+    pre.textContent = summary.text;
+    const actions = document.createElement("div");
+    actions.className = "confirm-actions";
+    const copy = document.createElement("button");
+    copy.type = "button";
+    copy.className = "btn btn-ghost";
+    copy.textContent = "Copy request";
+    const note = document.createElement("span");
+    note.className = "confirm-note";
+    copy.addEventListener("click", function() {
+      const done = function() {
+        copy.textContent = "Copied";
+        note.textContent = "Paste it into any email to Sterling.";
+        setTimeout(function() { copy.textContent = "Copy request"; }, 2500);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(summary.text).then(done, fallback);
+      } else {
+        fallback();
+      }
+      function fallback() {
+        const ta = document.createElement("textarea");
+        ta.value = summary.text;
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand("copy"); done(); } catch (e) { note.textContent = "Select the text above and copy it."; }
+        document.body.removeChild(ta);
+      }
+    });
+    actions.appendChild(copy);
+    actions.appendChild(note);
+    box.appendChild(h);
+    box.appendChild(p);
+    box.appendChild(pre);
+    box.appendChild(actions);
+    box.classList.add("is-visible");
+    box.scrollIntoView({ behavior: "smooth", block: "nearest" });
+  }
+
+  form.addEventListener("submit", function(e) {
+    e.preventDefault();
+    const email = emailInput.value.trim();
+    if (!isEmail(email)) {
+      emailInput.classList.add("is-invalid");
+      emailInput.setAttribute("aria-invalid", "true");
+      emailError.hidden = false;
+      emailInput.focus();
+      return;
+    }
+    emailInput.classList.remove("is-invalid");
+    emailInput.removeAttribute("aria-invalid");
+    emailError.hidden = true;
+
+    const s = buildSummary();
+    const subject = "Private walkthrough request — " + s.service + " — " + s.region;
+
+    if (BOOKING_URL) {
+      window.open(BOOKING_URL, "_blank", "noopener");
+      showConfirmation(s, "booking");
+      return;
+    }
+    if (INQUIRY_EMAIL) {
+      const href = "mailto:" + INQUIRY_EMAIL +
+        "?subject=" + encodeURIComponent(subject) +
+        "&body=" + encodeURIComponent(s.text);
+      window.location.href = href;
+      showConfirmation(s, "email");
+      return;
+    }
+    showConfirmation(s, "draft");
+  });
+
+  emailInput.addEventListener("input", function() {
+    if (isEmail(emailInput.value.trim())) {
+      emailInput.classList.remove("is-invalid");
+      emailInput.removeAttribute("aria-invalid");
+      emailError.hidden = true;
+    }
   });
 })();
 </script>
