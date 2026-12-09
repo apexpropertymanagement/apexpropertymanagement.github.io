@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sterling Property Care — Private Residence Stewardship</title>
+<title>Apex Property Management</title>
 <style>
   :root {
     --pearl: #FCFBF8;
@@ -36,7 +36,6 @@
     font-weight: 400;
     letter-spacing: 0.01em;
   }
-  /* Header */
   header {
     display: flex;
     flex-wrap: wrap;
@@ -47,23 +46,14 @@
     background: rgba(252, 251, 248, 0.96);
     border-bottom: 1px solid var(--marble);
   }
-  .brand {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-  }
+  .brand { display: flex; align-items: center; gap: 12px; }
   .monogram {
-    width: 36px;
-    height: 36px;
+    width: 36px; height: 36px;
     border: 1px solid var(--champagne);
     border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-family: Georgia, serif;
-    font-size: 16px;
-    color: var(--champagne);
-    background: var(--white);
+    display: flex; align-items: center; justify-content: center;
+    font-family: Georgia, serif; font-size: 16px;
+    color: var(--champagne); background: var(--white);
   }
   .brand-title {
     font-family: Georgia, serif;
@@ -75,52 +65,32 @@
   .brand-sub {
     display: block;
     font-size: 9.5px;
-    letter-spacing: 0.26em;
+    letter-spacing: 0.22em;
     text-transform: uppercase;
     color: var(--champagne);
     margin-top: 1px;
   }
   nav {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 18px;
-    font-size: 11px;
-    letter-spacing: 0.16em;
-    text-transform: uppercase;
+    display: flex; flex-wrap: wrap; align-items: center;
+    gap: 18px; font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase;
   }
-  nav a {
-    color: var(--taupe);
-    text-decoration: none;
-  }
+  nav a { color: var(--taupe); text-decoration: none; }
   nav a:hover { color: var(--espresso); }
   .btn {
     display: inline-block;
     padding: 11px 22px;
     border-radius: 2px;
-    font-size: 11px;
-    font-weight: 600;
-    letter-spacing: 0.18em;
-    text-transform: uppercase;
-    text-decoration: none;
-    cursor: pointer;
+    font-size: 11px; font-weight: 600;
+    letter-spacing: 0.18em; text-transform: uppercase;
+    text-decoration: none; cursor: pointer;
     border: 1px solid transparent;
     transition: all 0.18s ease;
   }
-  .btn-primary {
-    background: var(--espresso);
-    color: var(--pearl);
-    border-color: var(--espresso);
-  }
+  .btn-primary { background: var(--espresso); color: var(--pearl); border-color: var(--espresso); }
   .btn-primary:hover { background: #38322C; }
-  .btn-ghost {
-    background: transparent;
-    color: var(--espresso);
-    border-color: var(--oak);
-  }
+  .btn-ghost { background: transparent; color: var(--espresso); border-color: var(--oak); }
   .btn-ghost:hover { border-color: var(--champagne); color: var(--champagne); }
 
-  /* Editorial Hero */
   .hero {
     padding: 54px 28px 46px;
     text-align: center;
@@ -137,7 +107,7 @@
   }
   .hero h1 {
     margin: 0 auto 16px;
-    max-width: 580px;
+    max-width: 640px;
     font-size: 32px;
     line-height: 1.22;
     color: var(--espresso);
@@ -149,45 +119,9 @@
     color: var(--taupe);
   }
   .hero-actions {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 12px;
-    margin-bottom: 34px;
-  }
-  /* Minimalist Material & Atmosphere Strip */
-  .mood-strip {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
-    gap: 10px;
-    max-width: 640px;
-    margin: 0 auto;
-    padding-top: 24px;
-    border-top: 1px solid var(--marble);
-  }
-  .mood-item {
-    background: rgba(255, 255, 255, 0.72);
-    border: 1px solid var(--marble);
-    border-radius: 4px;
-    padding: 12px 10px;
-    text-align: center;
-  }
-  .mood-swatch {
-    width: 24px;
-    height: 24px;
-    border-radius: 50%;
-    margin: 0 auto 7px;
-    border: 1px solid var(--oak);
-  }
-  .mood-item span {
-    display: block;
-    font-size: 10.5px;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    color: var(--taupe);
+    display: flex; flex-wrap: wrap; justify-content: center; gap: 12px;
   }
 
-  /* Moving residence gallery */
   .residence-gallery {
     position: relative;
     height: min(52vw, 520px);
@@ -197,25 +131,20 @@
     border-bottom: 1px solid var(--marble);
   }
   .residence-gallery img {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
+    position: absolute; inset: 0;
+    width: 100%; height: 100%;
     object-fit: cover;
     opacity: 0;
-    animation: galleryFade 36s infinite;
+    animation: galleryFade 18s infinite;
   }
   .residence-gallery img:nth-child(1) { animation-delay: 0s; }
   .residence-gallery img:nth-child(2) { animation-delay: 6s; }
   .residence-gallery img:nth-child(3) { animation-delay: 12s; }
-  .residence-gallery img:nth-child(4) { animation-delay: 18s; }
-  .residence-gallery img:nth-child(5) { animation-delay: 24s; }
-  .residence-gallery img:nth-child(6) { animation-delay: 30s; }
   @keyframes galleryFade {
     0% { opacity: 0; }
-    4% { opacity: 1; }
-    16% { opacity: 1; }
-    20% { opacity: 0; }
+    8% { opacity: 1; }
+    33% { opacity: 1; }
+    41% { opacity: 0; }
     100% { opacity: 0; }
   }
   @media (prefers-reduced-motion: reduce) {
@@ -223,273 +152,126 @@
     .residence-gallery img:first-child { opacity: 1; }
   }
 
-  /* Sections */
-  section {
-    padding: 40px 28px;
-    border-bottom: 1px solid var(--marble);
+  .photo-panel { margin: 0; line-height: 0; background: var(--espresso); }
+  .photo-panel img {
+    width: 100%;
+    height: min(42vw, 420px);
+    object-fit: cover;
+    display: block;
   }
-  .sec-head {
-    text-align: center;
-    margin-bottom: 26px;
-  }
-  .sec-head h2 {
-    margin: 0 0 8px;
-    font-size: 25px;
-    color: var(--espresso);
-  }
-  .sec-head p {
-    margin: 0 auto;
-    max-width: 520px;
-    font-size: 13.5px;
-    color: var(--taupe);
-  }
-
-  /* Editorial Tabs */
-  .tabs {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 8px;
-    margin-bottom: 22px;
-  }
-  .tab-btn {
-    background: transparent;
-    color: var(--taupe);
-    border: 1px solid var(--marble);
-    padding: 8px 15px;
-    border-radius: 2px;
+  .photo-caption {
+    line-height: 1.5;
+    padding: 10px 28px 14px;
     font-size: 11px;
     letter-spacing: 0.14em;
     text-transform: uppercase;
-    cursor: pointer;
+    color: var(--taupe);
+    background: var(--silk);
+    border-bottom: 1px solid var(--marble);
   }
-  .tab-btn.active {
-    background: var(--espresso);
-    color: var(--pearl);
-    border-color: var(--espresso);
+
+  section { padding: 40px 28px; border-bottom: 1px solid var(--marble); }
+  .sec-head { text-align: center; margin-bottom: 26px; }
+  .sec-head h2 { margin: 0 0 8px; font-size: 25px; color: var(--espresso); }
+  .sec-head p { margin: 0 auto; max-width: 540px; font-size: 13.5px; color: var(--taupe); }
+
+  .tabs {
+    display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-bottom: 22px;
   }
-  .service-card {
-    background: var(--white);
+  .tab-btn {
+    background: transparent; color: var(--taupe);
     border: 1px solid var(--marble);
-    border-radius: 4px;
-    padding: 26px;
+    padding: 8px 15px; border-radius: 2px;
+    font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; cursor: pointer;
   }
+  .tab-btn.active { background: var(--espresso); color: var(--pearl); border-color: var(--espresso); }
+  .service-card { background: var(--white); border: 1px solid var(--marble); border-radius: 4px; padding: 26px; }
   .service-header {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    align-items: baseline;
-    gap: 10px;
-    padding-bottom: 14px;
-    margin-bottom: 16px;
-    border-bottom: 1px solid var(--linen);
+    display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline;
+    gap: 10px; padding-bottom: 14px; margin-bottom: 16px; border-bottom: 1px solid var(--linen);
   }
-  .service-header h3 {
-    margin: 0;
-    font-size: 21px;
-    color: var(--espresso);
-  }
-  .investment-tag {
-    font-family: Georgia, serif;
-    font-size: 15px;
-    color: var(--champagne);
-  }
+  .service-header h3 { margin: 0; font-size: 21px; color: var(--espresso); }
+  .investment-tag { font-family: Georgia, serif; font-size: 15px; color: var(--champagne); }
   .service-list {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 11px 22px;
-    list-style: none;
-    margin: 0;
-    padding: 0;
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 11px 22px; list-style: none; margin: 0; padding: 0;
   }
   .service-list li {
-    font-size: 13px;
-    color: var(--espresso);
-    padding-left: 16px;
-    position: relative;
+    font-size: 13px; color: var(--espresso); padding-left: 16px; position: relative;
   }
-  .service-list li::before {
-    content: "—";
-    position: absolute;
-    left: 0;
-    color: var(--champagne);
-  }
+  .service-list li::before { content: "—"; position: absolute; left: 0; color: var(--champagne); }
 
-  /* Quiet Luxury Pillars */
-  .pillars {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
-    gap: 16px;
+  .add-ons {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px;
   }
-  .pillar {
-    background: var(--pearl);
-    border: 1px solid var(--marble);
-    border-radius: 4px;
-    padding: 20px 18px;
+  .add-on {
+    background: var(--white); border: 1px solid var(--marble); border-radius: 4px; padding: 16px 16px 18px;
   }
-  .pillar-num {
-    font-family: Georgia, serif;
-    font-size: 13px;
-    letter-spacing: 0.18em;
-    color: var(--champagne);
-    margin-bottom: 8px;
-  }
-  .pillar h4 {
-    margin: 0 0 6px;
-    font-size: 14px;
-    font-weight: 600;
-    color: var(--espresso);
-  }
-  .pillar p {
-    margin: 0;
-    font-size: 12.5px;
-    color: var(--taupe);
-  }
+  .add-on h4 { margin: 0 0 6px; font-size: 14px; color: var(--espresso); }
+  .add-on p { margin: 0; font-size: 12.5px; color: var(--taupe); }
 
-  /* Regions */
-  .regions {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
-    gap: 16px;
-  }
+  .pillars { display: grid; grid-template-columns: repeat(auto-fit, minmax(185px, 1fr)); gap: 16px; }
+  .pillar { background: var(--pearl); border: 1px solid var(--marble); border-radius: 4px; padding: 20px 18px; }
+  .pillar-num { font-family: Georgia, serif; font-size: 13px; letter-spacing: 0.18em; color: var(--champagne); margin-bottom: 8px; }
+  .pillar h4 { margin: 0 0 6px; font-size: 14px; font-weight: 600; color: var(--espresso); }
+  .pillar p { margin: 0; font-size: 12.5px; color: var(--taupe); }
+
+  .regions { display: grid; grid-template-columns: repeat(auto-fit, minmax(195px, 1fr)); gap: 16px; }
   .region {
-    background: var(--white);
-    border: 1px solid var(--marble);
-    border-top: 2px solid var(--champagne);
-    border-radius: 4px;
-    padding: 20px;
+    background: var(--white); border: 1px solid var(--marble);
+    border-top: 2px solid var(--champagne); border-radius: 4px; padding: 20px;
   }
-  .region h4 {
-    margin: 0 0 6px;
-    font-size: 17px;
-    color: var(--espresso);
-  }
-  .region p {
-    margin: 0;
-    font-size: 12.5px;
-    color: var(--taupe);
-  }
+  .region h4 { margin: 0 0 6px; font-size: 17px; color: var(--espresso); }
+  .region p { margin: 0; font-size: 12.5px; color: var(--taupe); }
 
-  /* Estimator */
-  .est-card {
-    background: var(--white);
-    border: 1px solid var(--marble);
-    border-radius: 4px;
-    padding: 24px;
-  }
-  .form-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
-    gap: 14px;
-    margin-bottom: 18px;
-  }
+  .est-card { background: var(--white); border: 1px solid var(--marble); border-radius: 4px; padding: 24px; }
+  .form-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); gap: 14px; margin-bottom: 18px; }
   label {
-    display: block;
-    font-size: 10px;
-    letter-spacing: 0.18em;
-    text-transform: uppercase;
-    color: var(--taupe);
-    margin-bottom: 5px;
+    display: block; font-size: 10px; letter-spacing: 0.18em;
+    text-transform: uppercase; color: var(--taupe); margin-bottom: 5px;
   }
-  select, input {
-    width: 100%;
-    padding: 10px 11px;
-    border: 1px solid var(--marble);
-    border-radius: 2px;
-    background: var(--pearl);
-    color: var(--espresso);
-    font-size: 13px;
+  select, input, textarea {
+    width: 100%; padding: 10px 11px;
+    border: 1px solid var(--marble); border-radius: 2px;
+    background: var(--pearl); color: var(--espresso); font-size: 13px;
   }
+  textarea { font-family: inherit; resize: vertical; }
   .quote-bar {
-    background: var(--silk);
-    border: 1px solid var(--marble);
-    border-left: 3px solid var(--champagne);
-    padding: 16px 18px;
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    align-items: center;
-    gap: 14px;
+    background: var(--silk); border: 1px solid var(--marble); border-left: 3px solid var(--champagne);
+    padding: 16px 18px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 14px;
   }
-  .quote-val {
-    font-family: Georgia, serif;
-    font-size: 24px;
-    color: var(--espresso);
-  }
-  .quote-sub {
-    font-size: 11.5px;
-    color: var(--taupe);
-  }
+  .quote-val { font-family: Georgia, serif; font-size: 24px; color: var(--espresso); }
+  .quote-sub { font-size: 11.5px; color: var(--taupe); }
   .confirm-box {
-    margin-top: 12px;
-    padding: 16px 18px;
-    background: var(--pearl);
-    border: 1px solid var(--oak);
-    border-left: 3px solid var(--champagne);
-    font-size: 12.5px;
-    color: var(--espresso);
-    display: none;
+    margin-top: 12px; padding: 16px 18px; background: var(--pearl);
+    border: 1px solid var(--oak); border-left: 3px solid var(--champagne);
+    font-size: 12.5px; color: var(--espresso); display: none;
   }
   .confirm-box.is-visible { display: block; }
-  .confirm-box h4 {
-    margin: 0 0 6px;
-    font-size: 13px;
-    letter-spacing: 0.06em;
-  }
+  .confirm-box h4 { margin: 0 0 6px; font-size: 13px; letter-spacing: 0.06em; }
   .confirm-box p { margin: 0 0 10px; color: var(--taupe); line-height: 1.6; }
   .confirm-box .confirm-text {
-    margin: 0 0 10px;
-    padding: 10px 12px;
-    background: var(--silk);
-    border: 1px solid var(--marble);
-    font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
-    font-size: 11.5px;
-    line-height: 1.6;
-    white-space: pre-wrap;
-    color: var(--espresso);
+    margin: 0 0 10px; padding: 10px 12px; background: var(--silk);
+    border: 1px solid var(--marble); font-family: ui-monospace, Menlo, Consolas, monospace;
+    font-size: 11.5px; line-height: 1.6; white-space: pre-wrap; color: var(--espresso);
   }
   .confirm-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
   .confirm-actions .btn { padding: 8px 16px; font-size: 10px; }
   .confirm-note { font-size: 11px; color: var(--taupe); }
-  textarea {
-    width: 100%;
-    padding: 10px 11px;
-    border: 1px solid var(--marble);
-    border-radius: 2px;
-    background: var(--pearl);
-    color: var(--espresso);
-    font-family: inherit;
-    font-size: 13px;
-    resize: vertical;
-  }
-  .field-error {
-    margin-top: 4px;
-    font-size: 11px;
-    color: #8C3B2E;
-  }
+  .field-error { margin-top: 4px; font-size: 11px; color: #8C3B2E; }
   input.is-invalid, textarea.is-invalid { border-color: #B4685A; background: #FDF7F5; }
-  .direct-line {
-    margin: 14px 0 0;
-    font-size: 11.5px;
-    color: var(--taupe);
-  }
+  .direct-line { margin: 14px 0 0; font-size: 11.5px; color: var(--taupe); }
   .direct-line a { color: var(--champagne); text-decoration: none; border-bottom: 1px solid var(--oak); }
   .direct-line a:hover { border-color: var(--champagne); }
 
   footer {
-    background: var(--silk);
-    color: var(--taupe);
-    padding: 24px 28px;
-    text-align: center;
-    font-size: 11.5px;
-    letter-spacing: 0.08em;
+    background: var(--silk); color: var(--taupe);
+    padding: 24px 28px; text-align: center;
+    font-size: 11.5px; letter-spacing: 0.08em;
   }
   footer strong {
-    color: var(--espresso);
-    font-family: Georgia, serif;
-    letter-spacing: 0.16em;
-    text-transform: uppercase;
-    font-weight: 400;
+    color: var(--espresso); font-family: Georgia, serif;
+    letter-spacing: 0.16em; text-transform: uppercase; font-weight: 400;
   }
 </style>
 </head>
@@ -497,132 +279,197 @@
 <div class="site">
   <header>
     <div class="brand">
-      <div class="monogram">S</div>
+      <div class="monogram">A</div>
       <div>
-        <div class="brand-title">Sterling</div>
-        <span class="brand-sub">Private Residence Stewardship</span>
+        <div class="brand-title">Apex</div>
+        <span class="brand-sub">Property Management</span>
       </div>
     </div>
     <nav>
       <a href="#services">Services</a>
-      <a href="#standard">Standard</a>
-      <a href="#regions">Regions</a>
+      <a href="#grounds">Grounds &amp; Water</a>
+      <a href="#standard">How we work</a>
       <a href="#inquire" class="btn btn-primary">Private Consultation</a>
     </nav>
   </header>
 
   <div class="hero">
-    <div class="eyebrow">Fayetteville · Bentonville · Garland County</div>
-    <h1 class="serif">Not a Housekeeper.<br>Private Residence Stewardship for Busy Professionals Who Expect the Best.</h1>
-    <p class="hero-lead">Understated, NDA-protected care. Impeccable, every visit.</p>
+    <div class="eyebrow">Fayetteville · Bentonville · Lake Hamilton</div>
+    <h1 class="serif">Private homes, grounds, and water. Managed as an asset.</h1>
+    <p class="hero-lead">Apex Property Management cares for occupied estates, second homes, and lakefront properties. NDA-protected. Same team every visit. By appointment.</p>
     <div class="hero-actions">
       <a href="#inquire" class="btn btn-primary">Request a Private Walkthrough</a>
-      <a href="#services" class="btn btn-ghost">View Retainers &amp; Services</a>
-    </div>
-
-    <div class="mood-strip">
-      <div class="mood-item">
-        <div class="mood-swatch" style="background: linear-gradient(135deg,#FFFDF9,#EAE2D3);"></div>
-        <span>Honed Marble</span>
-      </div>
-      <div class="mood-item">
-        <div class="mood-swatch" style="background: linear-gradient(135deg,#DFCBB0,#B69B78);"></div>
-        <span>Wide-Plank Oak</span>
-      </div>
-      <div class="mood-item">
-        <div class="mood-swatch" style="background: linear-gradient(135deg,#F7F3EC,#DDD4C6);"></div>
-        <span>Fur &amp; Fine Linen</span>
-      </div>
-      <div class="mood-item">
-        <div class="mood-swatch" style="background: linear-gradient(135deg,#EFE6D4,#C8A870);"></div>
-        <span>Hearths &amp; Brass</span>
-      </div>
+      <a href="#services" class="btn btn-ghost">View services</a>
     </div>
   </div>
 
-  <div class="residence-gallery" aria-label="Private residence interiors and Arkansas lake estates">
-    <img src="gallery/ozark-great-room.jpg" alt="Lodge great room with chandelier, fire, and lake at sunset">
-    <img src="gallery/ozark-dining-chandelier.jpg" alt="Candlelit dining room with crystal chandelier overlooking a pool and lake">
-    <img src="gallery/ozark-sunset-pool.jpg" alt="Ozark estate at sunset with swimming pool, cabana, gardens, and lake">
-    <img src="gallery/ozark-pool-cabana.jpg" alt="Pool cabana, hydrangeas, and lake at dusk">
-    <img src="gallery/ozark-garden-lake.jpg" alt="Formal garden, infinity pool, and Ozark lake">
-    <img src="gallery/ozark-interior-garden-doors.jpg" alt="Sitting room with chandelier opening to a garden pool and lake">
+  <div class="residence-gallery" aria-label="Apex-managed residences">
+    <img src="gallery/outdoor-kitchen.jpg" alt="Covered outdoor kitchen and pool pavilion with stone arches and antler chandelier">
+    <img src="gallery/foyer.jpg" alt="Two-story foyer with curved stair, columns, and wood floors">
+    <img src="gallery/great-room.jpg" alt="Great room with fireplace, gallery, and formal entry">
   </div>
 
   <section id="services">
     <div class="sec-head">
-      <div class="eyebrow">Curated Stewardship</div>
-      <h2 class="serif">Unabashedly Top-Tier Estate Care</h2>
-      <p>Pricing is structured around flat private retainers and bespoke estate investments—never rushed hourly labor. <em>(Example top-tier Arkansas market rates.)</em></p>
+      <div class="eyebrow">Interior &amp; occupancy</div>
+      <h2 class="serif">Residence management</h2>
+      <p>Flat retainers and scoped visits. Example Arkansas ranges, confirmed at walkthrough.</p>
     </div>
-
     <div class="tabs" role="tablist">
-      <button class="tab-btn active" data-tab="stewardship" type="button">Residence Stewardship</button>
-      <button class="tab-btn" data-tab="lake" type="button">Lake Homes &amp; Luxury STRs</button>
-      <button class="tab-btn" data-tab="architectural" type="button">Post-Construction &amp; Handover</button>
-      <button class="tab-btn" data-tab="concierge" type="button">Estate Watch &amp; Concierge</button>
+      <button class="tab-btn active" data-tab="residence" type="button">Interiors</button>
+      <button class="tab-btn" data-tab="turnover" type="button">Guest &amp; tenant turnover</button>
+      <button class="tab-btn" data-tab="watch" type="button">Remote protection</button>
+      <button class="tab-btn" data-tab="handover" type="button">Handover &amp; events</button>
     </div>
-
     <div class="service-card" id="service-card"></div>
   </section>
 
+  <figure class="photo-panel">
+    <img src="gallery/foyer.jpg" alt="Entry hall and stair of a private residence">
+    <figcaption class="photo-caption">Interior care · entries, stairs, hearths, fine surfaces</figcaption>
+  </figure>
+
+  <section id="grounds">
+    <div class="sec-head">
+      <div class="eyebrow">Outside the house</div>
+      <h2 class="serif">Grounds, decks, glass, and water</h2>
+      <p>The work owners actually write checks for when the house, the yard, and the water have to stay guest-ready.</p>
+    </div>
+    <div class="add-ons">
+      <div class="add-on">
+        <h4>Landscaping</h4>
+        <p>Mowing, beds, seasonal color, irrigation checks, leaf and storm cleanup. Same crew, written schedule.</p>
+      </div>
+      <div class="add-on">
+        <h4>Deck detailing &amp; staining</h4>
+        <p>Wash, brighten, stain or seal railings and floors. Documented coats so the next season starts from a known finish.</p>
+      </div>
+      <div class="add-on">
+        <h4>Window cleaning</h4>
+        <p>Interior and exterior glass, tracks, and high work. Recurring or pre-arrival.</p>
+      </div>
+      <div class="add-on">
+        <h4>Pool maintenance</h4>
+        <p>Chemistry, skimming, filter and equipment checks, cover on and off. Weekly logs with photos.</p>
+      </div>
+      <div class="add-on">
+        <h4>Pond &amp; lake care</h4>
+        <p>Fountain and aerator checks, shoreline debris, dock walk, and vendor calls for algae or fish health.</p>
+      </div>
+      <div class="add-on">
+        <h4>Outdoor kitchen &amp; pavilion</h4>
+        <p>Grill, stone, and hearth care for covered kitchens and pool houses. Wipe-down after use, deep clean on schedule.</p>
+      </div>
+      <div class="add-on">
+        <h4>Stone, walks &amp; drive</h4>
+        <p>Soft wash of limestone and pavers, moss on north walls, oil spots, and winter salt rinse.</p>
+      </div>
+      <div class="add-on">
+        <h4>Seasonal open &amp; close</h4>
+        <p>Spring start and fall winterize: water, HVAC, pool, irrigation, docks, and a punch list with photos.</p>
+      </div>
+    </div>
+  </section>
+
+  <figure class="photo-panel">
+    <img src="gallery/outdoor-kitchen.jpg" alt="Stone outdoor kitchen beside the pool">
+    <figcaption class="photo-caption">Pool pavilion · outdoor kitchen · grounds</figcaption>
+  </figure>
+
+  <section id="more">
+    <div class="sec-head">
+      <div class="eyebrow">Also on retainer</div>
+      <h2 class="serif">What principals actually buy</h2>
+    </div>
+    <div class="add-ons">
+      <div class="add-on">
+        <h4>Remote property protection</h4>
+        <p>Scheduled inspections, alarm and camera walk-throughs, mail and packages, storm response, and a photo log after every visit.</p>
+      </div>
+      <div class="add-on">
+        <h4>Guest &amp; tenant turnover</h4>
+        <p>Same-day reset between guests or tenants: linens, kitchens, damage notes, and a timestamped room report.</p>
+      </div>
+      <div class="add-on">
+        <h4>Vendor desk</h4>
+        <p>One number for HVAC, plumbing, electrical, pest, roof, and smart-home techs. We meet them so you do not.</p>
+      </div>
+      <div class="add-on">
+        <h4>Pre-arrival staging</h4>
+        <p>Climate on, beds made, pantry basics, towels, and outdoor furniture set before the plane lands.</p>
+      </div>
+      <div class="add-on">
+        <h4>Holiday lighting</h4>
+        <p>Install, timers, takedown, and storage. House and trees, not a tangle of leftover cords.</p>
+      </div>
+      <div class="add-on">
+        <h4>Storm &amp; freeze watch</h4>
+        <p>Pipe heat, generator test, downed limbs, roof and gutter check after ice or high wind.</p>
+      </div>
+    </div>
+  </section>
+
+  <figure class="photo-panel">
+    <img src="gallery/great-room.jpg" alt="Great room with fireplace facing the formal entry">
+    <figcaption class="photo-caption">Occupied homes and second residences</figcaption>
+  </figure>
+
   <section id="standard" style="background: var(--silk);">
     <div class="sec-head">
-      <div class="eyebrow">The Sterling Standard</div>
-      <h2 class="serif">Old-Money Discretion, Modern Precision</h2>
+      <div class="eyebrow">How we work</div>
+      <h2 class="serif">Quiet, repeatable, insured</h2>
     </div>
     <div class="pillars">
       <div class="pillar">
         <div class="pillar-num">I.</div>
-        <h4>Absolute Discretion</h4>
-        <p>Unmarked arrival, background-checked specialists, and binding non-disclosure agreements standard on every engagement.</p>
+        <h4>Discretion</h4>
+        <p>Unmarked arrival, background-checked staff, and an NDA on every engagement.</p>
       </div>
       <div class="pillar">
         <div class="pillar-num">II.</div>
-        <h4>Fine-Surface Mastery</h4>
-        <p>Specialized pH-neutral care for honed Calacatta marble, oiled European oak, limestone fireplaces, unlacquered brass, and delicate fur/linen throws.</p>
+        <h4>Same people</h4>
+        <p>A dedicated team for your property. No rotating crews you have not met.</p>
       </div>
       <div class="pillar">
         <div class="pillar-num">III.</div>
-        <h4>Dedicated Stewards</h4>
-        <p>The exact same trusted specialists assigned to your residence—never rotating crews or unvetted substitutes.</p>
+        <h4>Proof of work</h4>
+        <p>Photo logs after inspections, turnovers, and storm visits. You see the house without flying in.</p>
       </div>
       <div class="pillar">
         <div class="pillar-num">IV.</div>
-        <h4>Sensory Finish</h4>
-        <p>Crisp hotel-pressed beds, aligned candlescapes, immaculate hearth glass, and your choice of fragrance-free or subtle botanical atmosphere.</p>
+        <h4>One desk</h4>
+        <p>Interiors, grounds, pool, glass, and vendors run through one manager. One invoice when you want it that way.</p>
       </div>
     </div>
   </section>
 
   <section id="regions">
     <div class="sec-head">
-      <div class="eyebrow">By Private Appointment</div>
-      <h2 class="serif">Northwest Arkansas &amp; Garland County</h2>
+      <div class="eyebrow">By appointment</div>
+      <h2 class="serif">Northwest Arkansas &amp; the lake</h2>
     </div>
     <div class="regions">
       <div class="region">
         <h4 class="serif">Fayetteville</h4>
-        <p>Mount Sequoyah estates, historic homes, executive recurring stewardship, and private game-weekend residence resets.</p>
+        <p>Occupied homes and estates. Recurring interiors, grounds, and event resets.</p>
       </div>
       <div class="region">
         <h4 class="serif">Bentonville</h4>
-        <p>Executive residences, contemporary custom builds, architectural post-construction handovers, and design-forward private rentals.</p>
+        <p>Executive residences, new construction handover, and private rentals.</p>
       </div>
       <div class="region">
-        <h4 class="serif">Garland County &amp; Lake Hamilton</h4>
-        <p>Lakefront second homes, seasonal opening &amp; closing care, pre-arrival candlelight &amp; pantry staging, and absentee Estate Watch.</p>
+        <h4 class="serif">Lake Hamilton</h4>
+        <p>Second homes: pool, pond, dock, seasonal open and close, and remote protection.</p>
       </div>
     </div>
   </section>
 
   <section id="inquire" style="background: var(--silk);">
     <div class="sec-head">
-      <div class="eyebrow">Private Walkthrough</div>
-      <h2 class="serif">Estimate Your Retainer &amp; Request a Consultation</h2>
-      <p>Select your residence profile below for an immediate top-tier investment range.</p>
+      <div class="eyebrow">Private walkthrough</div>
+      <h2 class="serif">Estimate a retainer</h2>
+      <p>Choose a profile for an example range. The walkthrough sets the real number.</p>
     </div>
-
     <div class="est-card">
       <form id="inquiry-form" novalidate>
         <div class="form-grid">
@@ -631,21 +478,21 @@
             <select id="r-region">
               <option value="Fayetteville">Fayetteville</option>
               <option value="Bentonville">Bentonville</option>
-              <option value="Garland County / Lake Hamilton">Garland County / Lake Hamilton</option>
+              <option value="Lake Hamilton">Lake Hamilton</option>
             </select>
           </div>
           <div>
-            <label for="r-tier">Stewardship Tier</label>
+            <label for="r-tier">Service</label>
             <select id="r-tier">
-              <option value="stewardship">Private Residence Stewardship (Per Visit)</option>
-              <option value="lake">Luxury Lake-Home / STR Turnover</option>
-              <option value="reset">Seasonal Restorative Estate Reset</option>
-              <option value="arch">Post-Construction Architectural Handover</option>
-              <option value="watch">Absentee Estate Watch (Monthly Retainer)</option>
+              <option value="residence">Residence interiors (per visit)</option>
+              <option value="grounds">Grounds, pool &amp; pond (monthly)</option>
+              <option value="turnover">Guest or tenant turnover</option>
+              <option value="watch">Remote property protection (monthly)</option>
+              <option value="seasonal">Seasonal open or close</option>
             </select>
           </div>
           <div>
-            <label for="r-size">Residence Scale</label>
+            <label for="r-size">Residence scale</label>
             <select id="r-size">
               <option value="1">2,000 – 3,000 sq. ft.</option>
               <option value="1.35">3,000 – 4,500 sq. ft.</option>
@@ -653,7 +500,7 @@
             </select>
           </div>
           <div>
-            <label for="r-name">Your Name</label>
+            <label for="r-name">Your name</label>
             <input id="r-name" type="text" placeholder="Optional" autocomplete="name">
           </div>
           <div>
@@ -667,14 +514,13 @@
           </div>
           <div style="grid-column: 1 / -1;">
             <label for="r-notes">Anything we should know?</label>
-            <textarea id="r-notes" rows="2" placeholder="Optional: finishes, pets, access notes, preferred timing"></textarea>
+            <textarea id="r-notes" rows="2" placeholder="Optional: pool, pond, deck, access, pets, timing"></textarea>
           </div>
         </div>
-
         <div class="quote-bar">
           <div>
             <div class="quote-val" id="q-val">$350 – $475</div>
-            <div class="quote-sub" id="q-sub">Example top-tier investment per visit · Confirmed at private walkthrough</div>
+            <div class="quote-sub" id="q-sub">Example range per visit · Confirmed at walkthrough</div>
           </div>
           <button class="btn btn-primary" id="q-btn" type="submit">Request Private Walkthrough</button>
         </div>
@@ -685,60 +531,60 @@
   </section>
 
   <footer>
-    <strong>Sterling Property Care</strong><br>
-    Fayetteville · Bentonville · Garland County, Arkansas · Discreet. Detailed. Impeccable.
+    <strong>Apex Property Management</strong><br>
+    Fayetteville · Bentonville · Lake Hamilton, Arkansas
   </footer>
 </div>
 
 <script>
 (function() {
   const tiers = {
-    stewardship: {
-      title: "Private Residence Stewardship",
-      price: "$350 – $650+ / visit · $1,400+ monthly retainer",
+    residence: {
+      title: "Residence interiors",
+      price: "$350 – $650+ / visit · monthly retainers from $1,400",
       items: [
-        "Weekly or bi-weekly white-glove stewardship by your dedicated 1–2 person team",
-        "Honed marble, soapstone, wide-plank wood & unlacquered brass surface-safe care",
-        "Limestone fireplace mantel & hearth-glass detailing, candle resetting & tray styling",
-        "Delicate textile, cashmere, linen & faux-fur throw grooming and crisp hotel bed dressing",
-        "Private Residence Dossier documenting finishes, security protocols & scent preferences",
-        "Insured, bonded, and NDA-protected with unmarked, discreet arrival"
+        "Recurring cleaning of living areas, kitchens, baths, and stairs",
+        "Hearth, mantel, and glass detailing",
+        "Beds, linens, and guest-ready finish",
+        "Finish-safe care of stone, wood, and metal",
+        "Same 1–2 person team, NDA, unmarked arrival",
+        "Insured and bonded"
       ]
     },
-    lake: {
-      title: "Lakefront Second Homes & Luxury STR Turnovers",
+    turnover: {
+      title: "Guest & tenant turnover",
       price: "$325 – $650+ / turnover",
       items: [
-        "Five-star same-day turnovers for Lake Hamilton & Bentonville luxury properties",
-        "Commercial-grade linen pressing, crisp towel staging & luxury bath amenity replenishment",
-        "Outdoor kitchen, stone terrace, firepit & lakeside lounge detailing",
-        "Timestamped room-by-room photographic verification & guest-damage inspection",
-        "Spring opening and autumn closing deep restorative resets for seasonal estates",
-        "Pre-arrival lighting, thermostat, floral & chilled-beverage staging upon request"
+        "Same-day reset between guests or tenants",
+        "Linens, towels, kitchen, and baths",
+        "Outdoor furniture and grill wipe-down",
+        "Timestamped photos and damage notes",
+        "Restock of agreed guest supplies",
+        "Report sent before the next arrival"
       ]
     },
-    architectural: {
-      title: "Post-Construction & Architectural Handover",
-      price: "$0.85 – $1.35 / sq. ft. · $1,500 minimum",
+    watch: {
+      title: "Remote property protection",
+      price: "$450 – $950 / month",
       items: [
-        "Multi-pass fine drywall and millwork dust extraction across custom cabinetry and trim",
-        "Scratch-free grout haze, paint-speck, and glazing-sticker removal on stone and glass",
-        "Inside-and-out detailing of integrated Sub-Zero/Wolf appliances, pantries & wine rooms",
-        "Architectural lighting, chandelier, vent, window-track, and hearth-surround detailing",
-        "Camera-ready final polish immediately prior to editorial photography or owner handover",
-        "Direct coordination with custom homebuilders, interior designers & luxury brokerages"
+        "Scheduled interior and exterior inspections",
+        "Alarm, camera, HVAC, plumbing, and humidity checks",
+        "Mail, packages, and obvious security issues",
+        "Storm visit within an agreed window",
+        "Photo log after every inspection",
+        "Vendor dispatch when something is wrong"
       ]
     },
-    concierge: {
-      title: "Absentee Estate Watch & Lifestyle Concierge",
-      price: "$450 – $950 / mo retainer · $150 / hr bespoke concierge",
+    handover: {
+      title: "Handover, events & construction dust",
+      price: "$1,500 minimum · or scoped by square foot",
       items: [
-        "Weekly or bi-weekly absentee residence inspections with photo-verified status logs",
-        "Storm, HVAC, humidity, plumbing, security-perimeter & mail/package stewardship",
-        "Pre-arrival grocery curation, fresh florals, fireplace prep & guest-suite readiness",
-        "Boutique primary-closet, pantry, and linen-room architectural organization",
-        "Post-dinner-party, gala, and holiday hosting discreet next-morning resets",
-        "Private on-site escort for designers, art installers, and specialty trades"
+        "Post-construction dust, stickers, and haze on stone and glass",
+        "Builder or designer walk-through punch",
+        "Next-morning reset after a dinner or holiday",
+        "Closet, pantry, and linen-room set-up",
+        "Coordination with trades on site",
+        "Camera-ready polish before listing photos or move-in"
       ]
     }
   };
@@ -765,35 +611,33 @@
       showTier(b.getAttribute("data-tab"));
     });
   });
-  showTier("stewardship");
+  showTier("residence");
 
   const rates = {
-    stewardship: [350, 475, "per visit (weekly / bi-weekly retainer)"],
-    lake: [325, 450, "per luxury turnover (plus linen pressing if elected)"],
-    reset: [850, 1250, "per seasonal restorative estate reset"],
-    arch: [1500, 2400, "per post-construction architectural handover"],
-    watch: [450, 950, "per month (absentee Estate Watch retainer)"]
+    residence: [350, 475, "per visit (weekly or bi-weekly)"],
+    grounds: [425, 850, "per month (grounds, pool, and pond)"],
+    turnover: [325, 450, "per guest or tenant turnover"],
+    watch: [450, 950, "per month (remote protection)"],
+    seasonal: [850, 1250, "per seasonal open or close"]
   };
 
   function calc() {
     const t = document.getElementById("r-tier").value;
     const m = parseFloat(document.getElementById("r-size").value);
     const r = rates[t];
-    const lo = t === "watch" ? r[0] : Math.round((r[0] * m) / 25) * 25;
-    const hi = t === "watch" ? r[1] : Math.round((r[1] * m) / 25) * 25;
+    const monthly = (t === "watch" || t === "grounds");
+    const lo = monthly ? r[0] : Math.round((r[0] * m) / 25) * 25;
+    const hi = monthly ? r[1] : Math.round((r[1] * m) / 25) * 25;
     document.getElementById("q-val").textContent = "$" + lo.toLocaleString() + " – $" + hi.toLocaleString();
-    document.getElementById("q-sub").textContent = "Example top-tier investment " + r[2] + " · Confirmed at private walkthrough";
+    document.getElementById("q-sub").textContent = "Example range " + r[2] + " · Confirmed at walkthrough";
   }
 
   document.getElementById("r-tier").addEventListener("change", calc);
   document.getElementById("r-size").addEventListener("change", calc);
   calc();
 
-  /* Where inquiries go. Fill one of these to switch the button from a
-     prepared draft to a live send. Leave both empty to keep the draft mode. */
   const INQUIRY_EMAIL = "Sterling.Property@pm.me";
   const BOOKING_URL = "";
-
   const form = document.getElementById("inquiry-form");
   const box = document.getElementById("q-confirm");
   const emailInput = document.getElementById("r-email");
@@ -814,9 +658,8 @@
     const email = emailInput.value.trim();
     const phone = document.getElementById("r-phone").value.trim();
     const notes = document.getElementById("r-notes").value.trim();
-
     const lines = [
-      "Private walkthrough request",
+      "Apex Property Management walkthrough request",
       "",
       "Name: " + (nm || "(not given)"),
       "Email: " + email,
@@ -824,7 +667,7 @@
       "Region: " + reg,
       "Service: " + lbl,
       "Residence scale: " + size,
-      "Estimated investment: " + val,
+      "Estimated range: " + val,
       "Notes: " + (notes || "(none)")
     ];
     return { text: lines.join("\n"), region: reg, service: lbl, estimate: val };
@@ -834,15 +677,12 @@
     box.innerHTML = "";
     const h = document.createElement("h4");
     const p = document.createElement("p");
-    if (mode === "booking") {
-      h.textContent = "Finish your request in the new tab";
-      p.textContent = "The booking page opened in a new tab. Your details are below in case you need them.";
-    } else if (mode === "email") {
+    if (mode === "email") {
       h.textContent = "Your email draft is opening";
-      p.textContent = "We reply to every private inquiry within one business day. If no email window appears, write to " + INQUIRY_EMAIL + " and paste the request below.";
+      p.textContent = "We reply within one business day. If no email window appears, write to " + INQUIRY_EMAIL + " and paste the request below.";
     } else {
       h.textContent = "Your request is ready";
-      p.textContent = "Copy the request below and send it to Sterling. We reply to every private inquiry within one business day.";
+      p.textContent = "Copy the request below and send it. We reply within one business day.";
     }
     const pre = document.createElement("div");
     pre.className = "confirm-text";
@@ -858,7 +698,7 @@
     copy.addEventListener("click", function() {
       const done = function() {
         copy.textContent = "Copied";
-        note.textContent = "Paste it into any email to Sterling.";
+        note.textContent = "Paste it into any email.";
         setTimeout(function() { copy.textContent = "Copy request"; }, 2500);
       };
       if (navigator.clipboard && navigator.clipboard.writeText) {
@@ -896,10 +736,8 @@
     }
     emailInput.classList.remove("is-invalid");
     emailError.hidden = true;
-
     const s = buildSummary();
-    const subject = "Private walkthrough request — " + s.service + " — " + s.region;
-
+    const subject = "Apex walkthrough — " + s.service + " — " + s.region;
     if (BOOKING_URL) {
       window.open(BOOKING_URL, "_blank", "noopener");
       showConfirmation(s, "booking");
