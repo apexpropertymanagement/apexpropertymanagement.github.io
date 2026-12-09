@@ -204,6 +204,14 @@
   .add-ons {
     display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px;
   }
+  #grounds .add-ons {
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+  }
+  @media (max-width: 1100px) {
+    #grounds .add-ons {
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    }
+  }
   .add-on {
     background: var(--white); border: 1px solid var(--marble); border-radius: 4px; padding: 16px 16px 18px;
   }
@@ -311,7 +319,7 @@
 
   <section id="services">
     <div class="sec-head">
-      <h2 class="serif">Residence management</h2>
+      <h2 class="serif">Estate management</h2>
     </div>
     <div class="tabs" role="tablist">
       <button class="tab-btn active" data-tab="residence" type="button">Interiors</button>
@@ -345,12 +353,8 @@
         <p>Interior and exterior glass, tracks, and high work. Recurring or pre-arrival.</p>
       </div>
       <div class="add-on">
-        <h4>Pool maintenance</h4>
-        <p>Chemistry, skimming, filter and equipment checks, cover on and off. Weekly logs with photos.</p>
-      </div>
-      <div class="add-on">
-        <h4>Pond &amp; lake care</h4>
-        <p>Fountain and aerator checks, shoreline debris removal, dock walk, and vendor calls for algae or fish health.</p>
+        <h4>Pool, pond &amp; lake</h4>
+        <p>Chemistry, skimming, filters, covers, fountain and aerator checks, shoreline debris, and dock walks. Weekly photo logs.</p>
       </div>
       <div class="add-on">
         <h4>Outdoor kitchen &amp; pavilion</h4>
