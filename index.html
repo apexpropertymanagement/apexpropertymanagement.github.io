@@ -135,16 +135,17 @@
     width: 100%; height: 100%;
     object-fit: cover;
     opacity: 0;
-    animation: galleryFade 18s infinite;
+    animation: galleryFade 24s infinite;
   }
   .residence-gallery img:nth-child(1) { animation-delay: 0s; }
   .residence-gallery img:nth-child(2) { animation-delay: 6s; }
   .residence-gallery img:nth-child(3) { animation-delay: 12s; }
+  .residence-gallery img:nth-child(4) { animation-delay: 18s; }
   @keyframes galleryFade {
     0% { opacity: 0; }
-    8% { opacity: 1; }
-    33% { opacity: 1; }
-    41% { opacity: 0; }
+    6% { opacity: 1; }
+    25% { opacity: 1; }
+    31% { opacity: 0; }
     100% { opacity: 0; }
   }
   @media (prefers-reduced-motion: reduce) {
@@ -314,6 +315,7 @@
   <div class="residence-gallery" aria-label="Apex-managed residences">
     <img src="gallery/outdoor-kitchen.jpg" alt="Covered outdoor kitchen and pool pavilion with stone arches and antler chandelier">
     <img src="gallery/foyer.jpg" alt="Two-story foyer with curved stair, columns, and wood floors">
+    <img src="gallery/kitchen.jpg" alt="Brown-cabinet kitchen with hardwood floors and tall indoor plants">
     <img src="gallery/great-room.jpg" alt="Great room with fireplace, gallery, and formal entry">
   </div>
 
@@ -332,6 +334,11 @@
   <figure class="photo-panel">
     <img src="gallery/foyer.jpg" alt="Entry hall and stair of a private residence">
     <figcaption class="photo-caption">Interior care · stairs, hearths, fine surfaces</figcaption>
+  </figure>
+
+  <figure class="photo-panel">
+    <img src="gallery/kitchen.jpg" alt="Brown wood kitchen with hardwood floors and large plants">
+    <figcaption class="photo-caption">Kitchen · hardwood · living plants</figcaption>
   </figure>
 
   <section id="grounds">
